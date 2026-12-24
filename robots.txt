@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://videokayatskiy.github.io/sitemap.xml
